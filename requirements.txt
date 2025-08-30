@@ -1,0 +1,1 @@
+# No external dependencies required other than the ADK itself.
